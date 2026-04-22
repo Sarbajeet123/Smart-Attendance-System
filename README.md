@@ -1,5 +1,4 @@
-﻿# Smart-Attendance-System
-#  Smart Attendance System (Face Recognition)
+﻿#  Smart Attendance System (Face Recognition)
 
 ##  Project Overview
 
